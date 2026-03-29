@@ -1,0 +1,19 @@
+# Build output
+build/
+*.o
+*.a
+
+# Output video
+output_clean.avi
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Raw pic folder (renamed images are in images/)
+pic/
